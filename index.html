@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,600;1,6..72,300;1,6..72,400&display=swap">
-<style>:root{color-scheme:only light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<style>:root{color-scheme:only light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000;caret-color:transparent}input,textarea,select,[contenteditable]:not([contenteditable=false i]){caret-color:auto}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
 <style>
 /* Layout: a small investment firm's site, restated for a data and AI consulting firm. A white header bar,
    one ink hero carrying the ghosted shield, full-width bands that alternate white and mist, plain section
@@ -509,7 +509,8 @@ a,button{-webkit-tap-highlight-color:rgba(66,31,143,.14)}
         <li><strong>Integrated AI assistants built front end to back end</strong><span>Quoting, answering questions and building reports from live client data, with guardrails built in.</span></li>
         <li><strong>Cloud data platforms</strong><span>Built in Azure from scratch, and running in production daily.</span></li>
         <li><strong>Backend and ERP overhauls</strong><span>Master data, legacy records and reporting databases rebuilt.</span></li>
-        <li><strong>CRM and ERP reverse engineering</strong><span>Undocumented systems mapped so their data can be put to use.</span></li>
+        <li><strong>CRM and ERP engineering</strong><span>Undocumented systems mapped so their data can be put to use.</span></li>
+        <li><strong>Private, on-premise AI for deal teams</strong><span>Open-weight models on hardware the firm owns, tuned on its own deal files, with nothing sent to an outside AI service.</span></li>
         <li><strong>Automated financial reporting</strong><span>Monthly closes rebuilt in code and matched to the penny.</span></li>
         <li><strong>Dashboards and analytics</strong><span>Power BI and SQL reporting on protected health data.</span></li>
       </ul>
@@ -540,13 +541,34 @@ a,button{-webkit-tap-highlight-color:rgba(66,31,143,.14)}
             <li>Built the front end and back end of a bilingual AI quoting assistant that works in English, Spanish and Spanglish</li>
             <li>The assistant searches the full catalog with live stock and drafts a quote for staff to approve</li>
             <li>Built an internal assistant for the sales team and centralized the company's employee resources behind it</li>
-            <li>Reverse engineered the company's CRM and mapped its data for use in quoting and reporting</li>
+            <li>Engineered a working map of the company's CRM data for use in quoting and reporting</li>
             <li>Connected the Shopify storefront and the Dynamics 365 Business Central ERP through read-only credentials</li>
             <li>Wrote a pipeline that collects book metadata and cover images from across the web, replacing manual look-ups</li>
             <li>Corrected age, grade and language data on 37,629 titles</li>
             <li>Taking over management of the company website</li>
           </ul>
           <dl class="built"><dt>Built with</dt><dd>Claude</dd><dd>Anthropic API</dd><dd>ChatGPT</dd><dd>OpenAI API</dd><dd>Python</dd><dd>JavaScript</dd><dd>Shopify</dd><dd>Dynamics 365</dd></dl>
+        </div>
+      </article>
+      <article class="case">
+        <div class="case-head">
+          <h3>A program for boutique investment banks</h3>
+          <p class="did">On-premise AI analyst platform, firm knowledge base and proprietary deal databases</p>
+          <dl class="case-meta"><div><dt>Sector</dt><dd>Investment banking</dd></div><div><dt>Services</dt><dd>AI tools, data engineering, systems integration, automation, security and access</dd></div></dl>
+        </div>
+        <div class="case-body">
+          <p class="case-sum">Deal work runs on confidential client financials, buyer lists and bids, and many advisory firms will not send that material to an outside AI service. Sentry designed this program for those firms. It puts open-weight models on hardware the firm owns, builds the firm's analyst tools on top of them and centralizes its deal history along the way, with the hardware, the tuned models and the data all staying with the firm.</p>
+          <ul class="case-list">
+            <li>Open-weight language, vision and speech models run on a Mac Studio in the firm's own office, with no client file, question or answer sent to an outside AI service</li>
+            <li>Candidate models are tested on the firm's own past deliverables before one is chosen, then tuned on its CIMs, teasers and pitch books so drafts read in the firm's style</li>
+            <li>The firm's full deal history is brought into one searchable knowledge base, with every answer cited to the source document and page</li>
+            <li>Buyer and precedent transaction databases are built from the firm's own closed deals: who was contacted, who bid, at what multiple, and why others passed</li>
+            <li>Financial statements are spread from PDFs and scans into the firm's Excel templates with working formulas, each figure linked to its source page and totals checked by code</li>
+            <li>First drafts of teasers, CIM sections, buyer lists and management presentations are written from the client's files and the firm's own history</li>
+            <li>Data rooms are indexed as files arrive, with cited answers to diligence questions and side-by-side comparisons of NDA markups, IOIs and LOIs</li>
+            <li>Access is walled off deal by deal, and every question and answer is logged for the firm's own supervision and records</li>
+          </ul>
+          <dl class="built"><dt>Built with</dt><dd>Mac Studio</dd><dd>MLX</dd><dd>LM Studio</dd><dd>Open-weight models</dd><dd>Whisper</dd><dd>PostgreSQL</dd><dd>pgvector</dd><dd>Python</dd><dd>Excel</dd></dl>
         </div>
       </article>
       <article class="case">
@@ -633,7 +655,11 @@ a,button{-webkit-tap-highlight-color:rgba(66,31,143,.14)}
       </div>
       <div class="practice">
         <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6V2H8"/><path d="m8 18-4 4V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2Z"/><path d="M2 12h2"/><path d="M9 11v2"/><path d="M15 11v2"/><path d="M20 12h2"/></svg>AI Tools</h3>
-        <p>Custom AI assistants built on a company's own data, from the chat window a customer sees to the back end behind it. Examples include a quoting assistant for customers, an internal assistant that knows the company's products and resources, and tools that write reports or pull data out of documents.</p>
+        <p>Custom AI assistants built on a company's own data, from the chat window a customer sees to the back end behind it, running on cloud models or entirely on the company's own hardware. Examples include a quoting assistant for customers, an internal assistant that knows the company's products and resources, and tools that write reports or pull data out of documents.</p>
+      </div>
+      <div class="practice">
+        <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/></svg>On-Premise AI</h3>
+        <p>Private AI for work that cannot go to an outside AI service, built for private equity, M&amp;A and other deal teams handling confidential financials, buyer lists and bids. Sentry specifies and sets up the hardware, tests open-weight language, vision and speech models on the firm's own past work, tunes the chosen model on its documents and builds the analyst tools on top. Agents can run overnight on indexing, document comparisons and buyer log updates, and newer models are benchmarked and swapped in as they are released. There are no per-user subscriptions or usage fees, and the setup grows from one machine by linking more as models and headcount grow.</p>
       </div>
       <div class="practice">
         <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M4.5 10H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-.5"/><path d="M4.5 14H4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2h-.5"/><path d="M6 6h.01"/><path d="M6 18h.01"/><path d="m15.7 13.4-.9-.3"/><path d="m9.2 10.9-.9-.3"/><path d="m10.6 15.7.3-.9"/><path d="m13.6 15.7-.4-1"/><path d="m10.8 9.3-.4-1"/><path d="m8.3 13.6 1-.4"/><path d="m14.7 10.8 1-.4"/><path d="m13.4 8.3-.3.9"/></svg>Backend Redesign</h3>
@@ -641,7 +667,7 @@ a,button{-webkit-tap-highlight-color:rgba(66,31,143,.14)}
       </div>
       <div class="practice">
         <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect width="8" height="8" x="3" y="3" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect width="8" height="8" x="13" y="13" rx="2"/></svg>Systems Integration</h3>
-        <p>Connecting ERPs, CRMs, storefronts and file feeds that were never set up to share data. Undocumented systems are reverse engineered and their data mapped directly.</p>
+        <p>Connecting ERPs, CRMs, storefronts and file feeds that were never set up to share data. Undocumented systems are engineered against directly and their data mapped.</p>
       </div>
       <div class="practice">
         <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg>Automation</h3>
@@ -653,11 +679,11 @@ a,button{-webkit-tap-highlight-color:rgba(66,31,143,.14)}
       </div>
       <div class="practice">
         <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/></svg>Security and Access</h3>
-        <p>Access controls, credentials, backups and security reviews for new builds and the systems a company already runs, including databases that hold protected health information.</p>
+        <p>Access controls, credentials, backups and security reviews for new builds and the systems a company already runs, including databases that hold protected health information and AI systems walled off deal by deal, with every question and answer logged.</p>
       </div>
       <div class="practice">
         <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg>Strategy and Assessments</h3>
-        <p>A full written review of the data and systems a company has today, for when the assessment itself is the deliverable. It is useful during diligence or after an acquisition, or when deciding where AI fits.</p>
+        <p>A full written review of the data and systems a company has today, for when the assessment itself is the deliverable. It is useful during diligence or after an acquisition, or when deciding where AI fits and whether it should run in the cloud or on hardware the company owns.</p>
       </div>
     </div>
     <div class="toolbox">
@@ -666,6 +692,7 @@ a,button{-webkit-tap-highlight-color:rgba(66,31,143,.14)}
         <div class="toolgroup"><h4>Cloud and Infrastructure</h4><ul><li>Microsoft Azure</li><li>Azure Functions</li><li>Azure Blob Storage</li><li>Azure Database for PostgreSQL</li><li>Microsoft Entra ID</li><li>Microsoft 365</li><li>SFTP</li><li>On-premise Windows servers</li></ul></div>
         <div class="toolgroup"><h4>Databases</h4><ul><li>PostgreSQL</li><li>SQL Server</li><li>Azure SQL</li><li>T-SQL</li><li>DBeaver</li></ul></div>
         <div class="toolgroup"><h4>AI</h4><ul><li>Claude</li><li>Claude Mythos</li><li>Anthropic API</li><li>Claude Code</li><li>ChatGPT</li><li>OpenAI API</li><li>Microsoft Copilot</li></ul></div>
+        <div class="toolgroup"><h4>On-Premise AI and Hardware</h4><ul><li>Mac Studio</li><li>MLX</li><li>LM Studio</li><li>Open-weight models</li><li>Whisper</li><li>pgvector</li><li>Thunderbolt 5 clustering</li></ul></div>
         <div class="toolgroup"><h4>Analytics and Reporting</h4><ul><li>Power BI</li><li>DAX</li><li>Power Query</li><li>Excel</li><li>pandas</li><li>Pulse Dashboard</li></ul></div>
         <div class="toolgroup"><h4>ERP, CRM and Commerce</h4><ul><li>Dynamics 365 Business Central</li><li>Dynamics 365 Marketing</li><li>Macola</li><li>Shopify</li><li>PioneerRx</li></ul></div>
         <div class="toolgroup"><h4>Languages and Web</h4><ul><li>Python</li><li>SQL</li><li>JavaScript</li><li>HTML and CSS</li><li>REST APIs</li><li>Web scraping</li><li>ONIX</li></ul></div>
@@ -747,8 +774,8 @@ a,button{-webkit-tap-highlight-color:rgba(66,31,143,.14)}
       <article class="person">
         <h3>Wyatt Richards</h3>
         <p class="role">Partner &amp; Co-Founder</p>
-        <p>Wyatt offers Sentry's clients experience in data architecture, full-stack development and private equity. He has designed and deployed data platforms, reporting systems and AI tools for small to mid-sized businesses, first as an independent consultant and later through Sentry. Wyatt has also gained analyst experience with two private equity firms, Best Buy and Target.</p>
-        <p>Wyatt's experience encompasses cloud architecture in Microsoft Azure, database design and administration, data modeling and pipelines, API and system integrations, backend redesign, ERP assessments and master data management, process and financial reporting automation, Power BI dashboards and Excel models, statistical analysis and forecasting, machine learning, pricing and inventory analytics, AI assistant and agent development, web and front-end development, Microsoft 365 administration, security and access management, financial modeling, valuation and M&amp;A analysis. He has worked with clients in a number of industries including healthcare, pharmacy program administration, manufacturing and education distribution.</p>
+        <p>Wyatt offers Sentry's clients experience in data architecture, full-stack development and private equity. He has designed and deployed data platforms, reporting systems and AI tools for small to mid-sized businesses, first as an independent consultant and later through Sentry. Wyatt has also gained analyst experience with two private equity firms, Best Buy and Target. He is the driving force behind Sentry's on-premise AI work, bringing deep hardware knowledge to specifying, building and running open-weight models on machines a firm owns, so deal teams can use AI without sending confidential material to an outside service.</p>
+        <p>Wyatt's experience encompasses cloud architecture in Microsoft Azure, database design and administration, data modeling and pipelines, API and system integrations, backend redesign, ERP assessments and master data management, process and financial reporting automation, Power BI dashboards and Excel models, statistical analysis and forecasting, machine learning, pricing and inventory analytics, AI assistant and agent development, on-premise AI hardware and open-weight model selection, tuning and deployment, web and front-end development, Microsoft 365 administration, security and access management, financial modeling, valuation and M&amp;A analysis. He has worked with clients in a number of industries including healthcare, pharmacy program administration, manufacturing and education distribution.</p>
         <p>Wyatt received an MS in Business Analytics from the University of St. Thomas and a BA in Mathematical Economics, with a minor in French, from Colorado College.</p>
         <a href="mailto:wyatt@sentryanalytics.com">Wyatt@SentryAnalytics.com</a>
       </article>
